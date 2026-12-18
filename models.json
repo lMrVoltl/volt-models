@@ -2,6 +2,48 @@
   "brand": "VOLTAGE",
   "models": [
     {
+      "id": "volt-quantum-3.5-flash",
+      "name": "Volt Quantum 3.5 Flash",
+      "family": "Volt Quantum",
+      "family_desc": "Фирменные дообученные модели VOLTAGE с поддержкой volt-viz, <write_file> и встроенного поиска.",
+      "params": "2B",
+      "tier": "Flash 2B",
+      "base_model": "Qwen3.5-2B",
+      "size_mb": 1179,
+      "min_free_ram_mb": 1800,
+      "vision": false,
+      "thinking": true,
+      "tags": [
+        "fast",
+        "code",
+        "think",
+        "volt"
+      ],
+      "description": "Быстрая модель нового поколения от VOLTAGE (Qwen 3.5 2B, Gated DeltaNet): volt-viz, <search> и режим «Максимум». Выбор квантизации при скачивании: Q4_0 (1179 МБ) или Q4_K_M (1262 МБ).",
+      "download_url": "https://github.com/lMrVoltl/volt-models/releases/download/quantum-3.5-flash/Volt-Quantum-3.5-Flash-2B-Q4_0.gguf",
+      "mmproj_url": "",
+      "quants": [
+        {
+          "id": "Q4_0",
+          "label": "Q4_0",
+          "badge": "Быстрая",
+          "size_mb": 1179,
+          "sha256": "717bee49517620f3b057702183412e76fc175c669e964bdd4d463c7873da5342",
+          "desc": "Максимальная скорость на ARM CPU (KleidiAI) и OpenCL.",
+          "download_url": "https://github.com/lMrVoltl/volt-models/releases/download/quantum-3.5-flash/Volt-Quantum-3.5-Flash-2B-Q4_0.gguf"
+        },
+        {
+          "id": "Q4_K_M",
+          "label": "Q4_K_M",
+          "badge": "Качество",
+          "size_mb": 1262,
+          "sha256": "b5d3db653dada299385da2d9c7785614d54b06fedd692b4bbd3f0d70afe4a07e",
+          "desc": "Выше точность кода, логики и volt-viz (+83 МБ).",
+          "download_url": "https://github.com/lMrVoltl/volt-models/releases/download/quantum-3.5-flash/Volt-Quantum-3.5-Flash-2B-Q4_K_M.gguf"
+        }
+      ]
+    },
+    {
       "id": "volt-ion-2.5",
       "name": "Volt Ion v2.5",
       "tier": "Базовая быстрая модель (аналог Flash)",
